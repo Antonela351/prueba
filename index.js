@@ -1,27 +1,46 @@
-function ejercicio1() {
-    const meses = [
-        "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
-        console.log(meses);
+function meses(params) {
+    let meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+    console.log(meses);
 }
-function ejercicio2() {
+
+
+
+//2
+function valor() {
     var valores = [true, 5, false, "hola", "adios", 2];
-    var texto1 = valores[3]; // "hola"
-    var texto2 = valores[4]; // "adios"
-}
-function ejercicio3() {
+    var suma = (valores[1]+valores[5]);
+    var resta = (valores[1]-valores[5]);
+    var potencia = (valores[1]**valores[5]);
+    var division = (valores[1]/valores[5]);
+    var multiplicacion = (valores[1]*valores[5]);
     
-if(texto1 > texto2){
-     console.log("El texto mayor es:", texto1, ".")
-console.log("El texto menor es:", texto2, ".")
-    }
-    {}
-var verdadero = valores[0]
- var falso = valores [2]
- console.log("resultado verdadero:", resultadotrue);
-    console.log("resultado falso:", resultadofalso);
-{
-    var numero1 = 5;
+    console.log ("la suma es: ", suma);
+    console.log ("la resta es: ", resta);
+    console.log ("la potencia es: ", potencia);
+    console.log ("la division es: ", division);
+    console.log ("la sumamultiplicacin es: ", multiplicacion);
+
+if (valores[3].length < valores[4].length){
+    
+    console.log("la afirmacion es: ", valores[0]);
+   }
+if (valores[3].length < valores[4].length){
+
+    console.log("la afirmacion es: ", valores[0]);
+   }
+}
+
+
+
+
+
+//3
+function numeros(){
+
+}
+var numero1 = 5;
 var numero2 = 8;
+
 if(numero1<numero2) {
 console.log("numero1 no es mayor que numero2");
 }
@@ -34,49 +53,73 @@ console.log("numero1 es negativo o distinto de cero");
 if(++numero1 < numero2) {
 console.log("Incrementar en 1 unidad el valor de numero1 no lo hace mayor o igual que numero2");
 }
-}
 
-var numeroDNI = parseInt(prompt("Introduce tu número de DNI:"));
-var letraUsuario = prompt("Introduce la letra de tu DNI:");
+
+
+
+
+function dni(){
 
 var letras = ['T', 'R', 'W', 'A', 'G', 'M', 'Y', 'F', 'P', 'D', 'X', 'B', 'N', 'J', 'Z', 'S', 'Q', 'V', 'H', 'L', 'C', 'K', 'E', 'T'];
 
-if (numeroDNI < 0 || numeroDNI > 99999999) {
-    console.error("El número proporcionado no es válido.");
-} 
+var numeroDNI = prompt("Introduce tu número de DNI:");
+var letra = prompt("Introduce la letra de tu DNI:");
+
+if (isNaN (numeroDNI) || numeroDNI == null || numeroDNI < 0 || numeroDNI > 99999999){
+    console.log("DNI incorrecto")
+}
+ 
 else {
     var resto = numeroDNI % 23;
-    var letraCalculada = letras[resto];
 
-    if (letraCalculada !== letraUsuario.toUpperCase()) {
-        console.error("la letra que ha indicado no es correcta");
-    } else {
-        console.error("el numero yla letra del DNI es incorrecta");
+    console.log("el resto es", resto);
+    console.log("la letra elegida es", letras[resto]);
+
+
+if (letra==letras[resto]) {
+        console.error("la letra coincide");
+    } 
+    else {
+        console.error("la letra no coincide");
     }
  }
 }
+
 ///ejercicio 5 es basicamEl factorial de un número entero n es una operación matemática que consiste en multiplicartodos los factores n x (n-1) x (n-2) x ... x 1. Así, el factorial de 5 (escrito como 5!) es igual a:5! = 5 x 4 x 3 x 2 x 1 = 120 Utilizando la estructura for, crear unscript que calcule el factorial de un número entero.
-var numero = 5; 
-var resultado = 1; 
-for (var i = numero; i > 0; i--)
-    { resultado = resultado * i; } console.log("El factorial de " + numero + " es: " + resultado); 
-document.writeln("<h2>El factorial de " + numero + "! es: " + resultado + "</h2>");
+function factorial(){
+
+var numero=prompt("ingrese un numero");
+    if (isNaN (numero) || numero == null || numero < 0 || numero == " "){
+    console.log("error, intentalo de nuevo")
+}
+else{ 
+    let resultado = 1; 
+    for(let i= numero; i>0; i--){
+        resultado = resultado*i;
+        console.log(numero, "! = ", numero, "x", i);
+    }
+    console.log("el resultado es", resultado)
+  }
+}
 
 //ejercicio 6 Escribir el código de una función a la que se pasa como parámetro un número entero y devuelve como resultado una cadena de texto que indica si el número es par o impar.Mostrar por pantalla el resultado devuelto por la funcion.;
+
+function funci(){
 var numero = prompt("ingrese un numero");
 if(isNaN (numero) || numero == null || numero == "" ){
-    ocument.writeln("El numero ingresado no es un numero. ")
+    document.writeln("El numero ingresado no es un numero. ")
 }
 else if (numero%2===0){
     document.writeln("el numero es par");
 }
 else {
     document.writeln("el numero es impar");
+  }
 }
 
-//EJERCICIO Definir una función que muestre información sobre una cadena de texto que se le pasacomo argumento. A partir de la cadena que se le pasa, la función determina si esa cadena está formada sólo por mayúsculas, sólo por minúsculas o por una mezcla de ambas.
-
-var texto = prompt("pone un texto aña");
+//EJERCICIO 7 Definir una función que muestre información sobre una cadena de texto que se le pasacomo argumento. A partir de la cadena que se le pasa, la función determina si esa cadena está formada sólo por mayúsculas, sólo por minúsculas o por una mezcla de ambas.
+function mayusculayminuscula(){
+var texto = prompt("ingrese un texto");
 if(!isNaN(texto ) || texto == null || texto == ""){
     console.error("el texto que has añadido es incorrecto")
 
@@ -91,8 +134,15 @@ else if (texto == texto.toLowerCase()){
 else {
     console.log("el texto esta hecho con mayusculas y minusculas")
 }
+}
 
-//ejersisio 8
+
+
+
+
+
+//ejercicio 8
+function palindromo(){
 var texto = prompt("pone un texto aña");
 var manzana=texto.replaceAll(""," ").toLowerCase();
 var frutilla=manzana.split("").reverse().join("");
@@ -101,10 +151,11 @@ if(texto==frutilla){
 }
 else {
     console.log("no es un palindromo")
-} 
+  } 
+}
 
 //EJERCICIO 9 Definir la siguiente jerarquía de objetos, haciendo uso de los prototipos de JavaScript: Objeto Persona con las propiedades nombre, edad y género, y el método obtDetalles(), que muestra por pantalla las propiedades de la persona. Objeto Estudiante, que hereda de Persona, e incluye las propiedades curso y grupo y el método registrar(). Objeto Profesor, que hereda de Persona, e incluye las propiedades asignatura y nivel y el método asignar(). Crear los objetos y casos de prueba necesarios para comprobar el correcto funcionamiento de la jerarquía.
-
+function persona(){
     /* PERSONA */
     function Persona(nombre, edad, genero){
         this.nombre = nombre;
@@ -143,3 +194,26 @@ else {
     Profesor.prototype.asignar = function(){
         console.log(`${this.nombre} ha sido asignado a la asignatura ${this.asignatura} y nivel ${this.nivel}`);
     }
+}
+
+    //ejercicio 10 final papu function EjercicioN10() 
+    function final(){
+
+
+    let arr = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+
+    for(var i = 0; i < 36000; i++)
+    {
+        let dado1 = Math.floor(Math.random() * 6) + 1;
+        let dado2 = Math.floor(Math.random() * 6) + 1;
+        let suma = dado1 + dado2;
+        arr[suma] = arr[suma] + 1;
+    }
+
+    console.log(arr);
+
+    for(let j = 2; j < 13; j++)
+    {
+        console.log("El numero " + j + " salió: "+ arr[j]+ " veces en total.");  
+    }
+}

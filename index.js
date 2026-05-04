@@ -47,7 +47,7 @@ console.log("numero1 no es mayor que numero2");
 if(numero2 > 0) {
 console.log("numero2 es positivo");
 }
-if(numero1 < 0 || numero1 != 0) {
+if(numero1 != 0 || numero1 < 0) {
 console.log("numero1 es negativo o distinto de cero");
 }
 if(++numero1 < numero2) {
@@ -65,7 +65,7 @@ var letras = ['T', 'R', 'W', 'A', 'G', 'M', 'Y', 'F', 'P', 'D', 'X', 'B', 'N', '
 var numeroDNI = prompt("Introduce tu número de DNI:");
 var letra = prompt("Introduce la letra de tu DNI:");
 
-if (isNaN (numeroDNI) || numeroDNI == null || numeroDNI < 0 || numeroDNI > 99999999){
+if (isNaN (numeroDNI) || numeroDNI == " " || numeroDNI < 0 || numeroDNI > 99999999){
     console.log("DNI incorrecto")
 }
  
@@ -143,10 +143,10 @@ else {
 
 //ejercicio 8
 function palindromo(){
-var texto = prompt("pone un texto aña");
-var manzana=texto.replaceAll(""," ").toLowerCase();
-var frutilla=manzana.split("").reverse().join("");
-if(texto==frutilla){
+var texto = prompt("pone un texto");
+var textoanalizado=texto.replaceAll(" ","").toLowerCase();
+var textomodificado=textoanalizado.split("").reverse().join("");
+if(texto==textomodificado){
     console.log("es un palindromo")
 }
 else {
@@ -212,7 +212,7 @@ function persona(){
 
     console.log(arr);
 
-    for(let j = 2; j < 13; j++)
+    for(let j = 2; j < 12; j++)
     {
         console.log("El numero " + j + " salió: "+ arr[j]+ " veces en total.");  
     }
